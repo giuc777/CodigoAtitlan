@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- ════════════════════════════════════════════════════════════════════ -->
+  <!-- CONFIGURACIÓN GENERAL                                               -->
+  <!-- ════════════════════════════════════════════════════════════════════ -->
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <meta content="web_standard" name="shell-type"/>
+  <title>Código Atitlán | Software que entiende tu negocio</title>
+
+  <!-- SEO + vista previa al compartir por WhatsApp/Facebook -->
+  <meta name="description" content="Software que entiende tu negocio. POS, inventario y fiados para negocios de Panajachel. Desarrollo a medida con soporte local en Sololá." />
+  <meta property="og:title" content="Código Atitlán | Software que entiende tu negocio" />
+  <meta property="og:description" content="POS, inventario y fiados para negocios de Panajachel. Desarrollo a medida con soporte local." />
+  <meta property="og:type" content="website" />
+  <!-- Cambia la URL y la imagen cuando tengas dominio y preview.jpg -->
+  <meta property="og:url" content="https://codigoatitlan.gt/" />
+  <meta property="og:image" content="https://codigoatitlan.gt/preview.jpg" />
+
+  <!-- Favicon (usa el archivo de tu carpeta img) -->
+  <link rel="icon" type="image/png" href="img/Favicon.png" />
+
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+
+  <style>
+    @layer base { html, body { margin: 0; padding: 0; } body { overscroll-behavior: none; } main>:first-child { margin-top: 0 !important; } main>:last-child { margin-bottom: 0 !important; } }
+    ::-webkit-scrollbar { display: none; }
+
+    /* ════════════════════════════════════════════════════════════════════ */
+    /* VARIABLES DE COLOR — MODO CLARO                                     */
+    /* ════════════════════════════════════════════════════════════════════ */
+    :root {
+      --c-surface-container-highest: 218 226 253;
+      --c-inverse-on-surface: 238 240 255;
+      --c-primary-fixed-dim: 129 209 240;
+      --c-surface-container-lowest: 255 255 255;
+      --c-inverse-surface: 40 48 68;
+      --c-on-surface: 19 27 46;
+      --c-outline: 111 120 125;
+      --c-tertiary-container: 63 113 135;
+      --c-on-tertiary-fixed-variant: 20 76 97;
+      --c-on-surface-variant: 63 72 76;
+      --c-primary-fixed: 185 234 255;
+      --c-on-secondary-fixed: 0 33 21;
+      --c-on-tertiary-fixed: 0 31 42;
+      --c-on-error: 255 255 255;
+      --c-surface-container-high: 226 231 255;
+      --c-on-primary: 255 255 255;
+      --c-on-primary-container: 211 241 255;
+      --c-tertiary: 36 88 110;
+      --c-on-tertiary: 255 255 255;
+      --c-outline-variant: 190 200 205;
+      --c-on-secondary-fixed-variant: 0 81 58;
+      --c-on-secondary-container: 0 115 83;
+      --c-secondary-fixed-dim: 123 216 177;
+      --c-surface-dim: 210 217 244;
+      --c-on-tertiary-container: 215 240 255;
+      --c-error-container: 255 218 214;
+      --c-inverse-primary: 129 209 240;
+      --c-background: 250 248 255;
+      --c-on-primary-fixed: 0 31 41;
+      --c-on-background: 19 27 46;
+      --c-secondary: 0 108 78;
+      --c-tertiary-fixed: 190 233 255;
+      --c-on-error-container: 147 0 10;
+      --c-surface-container: 234 237 255;
+      --c-primary: 0 90 113;
+      --c-tertiary-fixed-dim: 156 206 230;
+      --c-surface: 250 248 255;
+      --c-secondary-container: 151 245 204;
+      --c-surface-container-low: 242 243 255;
+      --c-on-secondary: 255 255 255;
+      --c-secondary-fixed: 151 245 204;
+      --c-error: 186 26 26;
+      --c-surface-bright: 250 248 255;
+      --c-on-primary-fixed-variant: 0 77 98;
+      --c-primary-container: 14 116 144;
+      --c-surface-tint: 0 103 129;
+      --c-surface-variant: 218 226 253;
+    }
+
+    /* ════════════════════════════════════════════════════════════════════ */
+    /* VARIABLES DE COLOR — MODO OSCURO                                    */
+    /* ════════════════════════════════════════════════════════════════════ */
+    .dark {
+      --c-surface-container-highest: 38 49 59;
+      --c-inverse-on-surface: 40 48 68;
+      --c-primary-fixed-dim: 129 209 240;
+      --c-surface-container-lowest: 10 15 20;
+      --c-inverse-surface: 226 231 238;
+      --c-on-surface: 226 231 238;
+      --c-outline: 137 147 152;
+      --c-tertiary-container: 20 76 97;
+      --c-on-tertiary-fixed-variant: 190 233 255;
+      --c-on-surface-variant: 191 200 205;
+      --c-primary-fixed: 185 234 255;
+      --c-on-secondary-fixed: 151 245 204;
+      --c-on-tertiary-fixed: 190 233 255;
+      --c-on-error: 105 0 5;
+      --c-surface-container-high: 32 41 50;
+      --c-on-primary: 0 53 67;
+      --c-on-primary-container: 211 241 255;
+      --c-tertiary: 156 206 230;
+      --c-on-tertiary: 0 53 68;
+      --c-outline-variant: 63 72 76;
+      --c-on-secondary-fixed-variant: 123 216 177;
+      --c-on-secondary-container: 151 245 204;
+      --c-secondary-fixed-dim: 123 216 177;
+      --c-surface-dim: 15 20 25;
+      --c-on-tertiary-container: 190 233 255;
+      --c-error-container: 147 0 10;
+      --c-inverse-primary: 0 90 113;
+      --c-background: 15 20 25;
+      --c-on-primary-fixed: 0 31 41;
+      --c-on-background: 226 231 238;
+      --c-secondary: 123 216 177;
+      --c-tertiary-fixed: 190 233 255;
+      --c-on-error-container: 255 218 214;
+      --c-surface-container: 26 34 42;
+      --c-primary: 129 209 240;
+      --c-tertiary-fixed-dim: 156 206 230;
+      --c-surface: 15 20 25;
+      --c-secondary-container: 0 81 58;
+      --c-surface-container-low: 21 27 34;
+      --c-on-secondary: 0 56 37;
+      --c-secondary-fixed: 151 245 204;
+      --c-error: 255 180 171;
+      --c-surface-bright: 53 60 68;
+      --c-on-primary-fixed-variant: 0 77 98;
+      --c-primary-container: 0 77 98;
+      --c-surface-tint: 129 209 240;
+      --c-surface-variant: 63 72 76;
+    }
+
+    html { background-color: rgb(var(--c-surface)); transition: background-color 0.2s ease; }
+    body { transition: background-color 0.2s ease, color 0.2s ease; }
+  </style>
+
+  <!-- Detecta el tema antes de renderizar (evita parpadeo) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (saved === 'dark' || (!saved && prefersDark)) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CONFIG DE TAILWIND (colores apuntan a variables CSS) -->
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "surface-container-highest": "rgb(var(--c-surface-container-highest) / <alpha-value>)",
+            "inverse-on-surface": "rgb(var(--c-inverse-on-surface) / <alpha-value>)",
+            "primary-fixed-dim": "rgb(var(--c-primary-fixed-dim) / <alpha-value>)",
+            "surface-container-lowest": "rgb(var(--c-surface-container-lowest) / <alpha-value>)",
+            "inverse-surface": "rgb(var(--c-inverse-surface) / <alpha-value>)",
+            "on-surface": "rgb(var(--c-on-surface) / <alpha-value>)",
+            "outline": "rgb(var(--c-outline) / <alpha-value>)",
+            "tertiary-container": "rgb(var(--c-tertiary-container) / <alpha-value>)",
+            "on-tertiary-fixed-variant": "rgb(var(--c-on-tertiary-fixed-variant) / <alpha-value>)",
+            "on-surface-variant": "rgb(var(--c-on-surface-variant) / <alpha-value>)",
+            "primary-fixed": "rgb(var(--c-primary-fixed) / <alpha-value>)",
+            "on-secondary-fixed": "rgb(var(--c-on-secondary-fixed) / <alpha-value>)",
+            "on-tertiary-fixed": "rgb(var(--c-on-tertiary-fixed) / <alpha-value>)",
+            "on-error": "rgb(var(--c-on-error) / <alpha-value>)",
+            "surface-container-high": "rgb(var(--c-surface-container-high) / <alpha-value>)",
+            "on-primary": "rgb(var(--c-on-primary) / <alpha-value>)",
+            "on-primary-container": "rgb(var(--c-on-primary-container) / <alpha-value>)",
+            "tertiary": "rgb(var(--c-tertiary) / <alpha-value>)",
+            "on-tertiary": "rgb(var(--c-on-tertiary) / <alpha-value>)",
+            "outline-variant": "rgb(var(--c-outline-variant) / <alpha-value>)",
+            "on-secondary-fixed-variant": "rgb(var(--c-on-secondary-fixed-variant) / <alpha-value>)",
+            "on-secondary-container": "rgb(var(--c-on-secondary-container) / <alpha-value>)",
+            "secondary-fixed-dim": "rgb(var(--c-secondary-fixed-dim) / <alpha-value>)",
+            "surface-dim": "rgb(var(--c-surface-dim) / <alpha-value>)",
+            "on-tertiary-container": "rgb(var(--c-on-tertiary-container) / <alpha-value>)",
+            "error-container": "rgb(var(--c-error-container) / <alpha-value>)",
+            "inverse-primary": "rgb(var(--c-inverse-primary) / <alpha-value>)",
+            "background": "rgb(var(--c-background) / <alpha-value>)",
+            "on-primary-fixed": "rgb(var(--c-on-primary-fixed) / <alpha-value>)",
+            "on-background": "rgb(var(--c-on-background) / <alpha-value>)",
+            "secondary": "rgb(var(--c-secondary) / <alpha-value>)",
+            "tertiary-fixed": "rgb(var(--c-tertiary-fixed) / <alpha-value>)",
+            "on-error-container": "rgb(var(--c-on-error-container) / <alpha-value>)",
+            "surface-container": "rgb(var(--c-surface-container) / <alpha-value>)",
+            "primary": "rgb(var(--c-primary) / <alpha-value>)",
+            "tertiary-fixed-dim": "rgb(var(--c-tertiary-fixed-dim) / <alpha-value>)",
+            "surface": "rgb(var(--c-surface) / <alpha-value>)",
+            "secondary-container": "rgb(var(--c-secondary-container) / <alpha-value>)",
+            "surface-container-low": "rgb(var(--c-surface-container-low) / <alpha-value>)",
+            "on-secondary": "rgb(var(--c-on-secondary) / <alpha-value>)",
+            "secondary-fixed": "rgb(var(--c-secondary-fixed) / <alpha-value>)",
+            "error": "rgb(var(--c-error) / <alpha-value>)",
+            "surface-bright": "rgb(var(--c-surface-bright) / <alpha-value>)",
+            "on-primary-fixed-variant": "rgb(var(--c-on-primary-fixed-variant) / <alpha-value>)",
+            "primary-container": "rgb(var(--c-primary-container) / <alpha-value>)",
+            "surface-tint": "rgb(var(--c-surface-tint) / <alpha-value>)",
+            "surface-variant": "rgb(var(--c-surface-variant) / <alpha-value>)"
+          },
+          borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+          spacing: { "space-2xl": "4rem", "margin-mobile": "1.25rem", "gutter": "1.5rem", "margin": "2rem", "space-xs": "0.25rem", "space-sm": "0.5rem", "gutter-mobile": "1rem", "space-lg": "1.5rem", "space-md": "1rem", "space-xl": "2.5rem" },
+          fontFamily: { "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "body-sm": ["Inter"], "headline-md": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "body-md": ["Inter"], "title-md": ["Plus Jakarta Sans"], "label-md": ["Inter"], "display": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "display-mobile": ["Plus Jakarta Sans"] },
+          fontSize: { "headline-lg-mobile": ["32px", { lineHeight: "40px", fontWeight: "700" }], "headline-lg": ["40px", { lineHeight: "48px", fontWeight: "700" }], "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }], "body-sm": ["14px", { lineHeight: "20px", fontWeight: "400" }], "headline-md": ["28px", { lineHeight: "36px", fontWeight: "600" }], "label-sm": ["12px", { lineHeight: "16px", fontWeight: "500" }], "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }], "title-md": ["18px", { lineHeight: "26px", fontWeight: "600" }], "label-md": ["14px", { lineHeight: "20px", fontWeight: "600" }], "display": ["56px", { lineHeight: "64px", fontWeight: "700" }], "headline-sm": ["22px", { lineHeight: "30px", fontWeight: "600" }], "display-mobile": ["40px", { lineHeight: "48px", fontWeight: "700" }] }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container">
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- HEADER FIJO                                                                 -->
+<!-- Logo: LogoHorizontal.png. En modo oscuro se invierte a blanco.              -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+  <div class="h-20 w-full px-margin-mobile lg:px-margin flex items-center justify-between gap-space-md">
+    <div class="flex items-center gap-space-md shrink-0">
+      <a class="flex items-center" href="#">
+        <img src="img/LogoHorizontal.png" alt="Código Atitlán" class="h-10 w-auto dark:brightness-0 dark:invert" />
+      </a>
+      <div class="hidden xl:flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm">
+        <span class="w-2 h-2 rounded-full bg-secondary"></span>
+        <span>Panajachel, Sololá 🇬🇹</span>
+      </div>
+    </div>
+    <nav class="hidden lg:flex items-center gap-space-md">
+      <a class="transition-colors text-primary font-label-md hover:text-secondary" href="#problemas">Problemas</a>
+      <a class="transition-colors text-primary font-label-md hover:text-secondary" href="#soluciones">Soluciones</a>
+      <a class="transition-colors text-primary font-label-md hover:text-secondary" href="#demo">Demo</a>
+      <a class="transition-colors text-primary font-label-md hover:text-secondary" href="#servicios">Servicios</a>
+      <a class="transition-colors text-primary font-label-md hover:text-secondary" href="#proceso">Proceso</a>
+      <a class="transition-colors text-primary font-label-md hover:text-secondary" href="#precios">Precios</a>
+      <a class="transition-colors text-primary font-label-md hover:text-secondary" href="#preguntas">Preguntas</a>
+    </nav>
+    <div class="flex items-center gap-space-sm shrink-0">
+      <button id="theme-toggle" aria-label="Cambiar entre modo claro y oscuro" title="Cambiar tema" class="w-10 h-10 rounded-lg bg-surface-container hover:bg-surface-container-high flex items-center justify-center text-on-surface-variant transition-colors">
+        <span class="material-symbols-outlined text-[20px]" id="theme-icon">dark_mode</span>
+      </button>
+      <a class="inline-flex items-center gap-2 bg-secondary text-on-secondary px-4 py-2.5 rounded-lg font-label-md text-label-md shadow-[0_1px_3px_0_rgba(14,116,144,0.05)] hover:bg-secondary-container hover:text-on-secondary-container transition-all" href="https://wa.me/50247913781" rel="noopener noreferrer" target="_blank">
+        <span class="material-symbols-outlined text-[18px]">chat</span>
+        <span class="hidden sm:inline">WhatsApp Directo</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="w-full pt-20 bg-surface">
+<div class="flex flex-col w-full">
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- SECCIÓN 1: HERO                                                             -->
+<!-- Subtítulo abre con el slogan. H1 se mantiene para SEO local.                -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<section class="relative w-full overflow-hidden bg-gradient-to-b from-surface via-surface-container-low to-surface py-space-xl lg:py-space-2xl px-margin-mobile lg:px-margin">
+  <div class="absolute -top-36 -right-36 w-96 h-96 rounded-full bg-secondary-container/20 blur-3xl pointer-events-none"></div>
+  <div class="absolute top-1/2 -left-40 w-80 h-80 rounded-full bg-primary-fixed/25 blur-3xl pointer-events-none"></div>
+  <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center relative z-10">
+    <div class="lg:col-span-7 flex flex-col items-start gap-space-md">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-secondary-container text-on-secondary-container shadow-sm">
+        <span class="text-base leading-none">🌱</span>
+        <span class="font-label-sm text-label-sm font-semibold tracking-wide">Hecho en Panajachel para negocios del Lago de Atitlán</span>
+      </div>
+      <h1 class="font-display text-display font-extrabold tracking-tight text-on-surface text-balance">
+        Sistemas sencillos para negocios de <span class="text-primary underline decoration-secondary decoration-4 underline-offset-8">Panajachel</span>
+      </h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl text-pretty">
+        <strong class="text-on-surface">Software que entiende tu negocio.</strong> Desarrollo a medida para que atiendas mejor a tus clientes sin enredarte con tecnología complicada ni pagar suscripciones en dólares.
+      </p>
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-space-sm w-full sm:w-auto pt-space-xs">
+        <a class="relative group inline-flex items-center justify-center gap-3 bg-secondary text-on-secondary px-6 py-4 rounded-xl font-label-md text-label-md tracking-wide shadow-md hover:bg-on-secondary-container transition-all" href="https://wa.me/50247913781?text=Hola%20C%C3%B3digo%20Atitl%C3%A1n,%20quisiera%20agendar%20mi%20diagn%C3%B3stico%20gratuito" rel="noopener noreferrer" target="_blank">
+          <span class="relative flex h-3 w-3">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3 w-3 bg-white"></span>
+          </span>
+          <span class="material-symbols-outlined text-[20px]">chat</span>
+          <span>Agendar diagnóstico gratis por WhatsApp</span>
+        </a>
+        <a class="inline-flex items-center justify-center gap-2.5 bg-surface-container-lowest text-primary px-5 py-4 rounded-xl font-label-md text-label-md shadow-sm hover:bg-surface-container transition-all" href="#demo">
+          <span class="material-symbols-outlined text-primary text-[20px]" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+          <span>Ver demo interactiva</span>
+        </a>
+      </div>
+      <div class="pt-space-sm flex flex-wrap items-center gap-x-6 gap-y-2 text-on-surface-variant font-label-sm text-label-sm">
+        <div class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-secondary text-[18px]">verified</span>
+          <span class="font-medium">Soporte presencial en Pana</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-primary text-[18px]">cloud_off</span>
+          <span class="font-medium">Funciona sin internet</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-tertiary text-[18px]">payments</span>
+          <span class="font-medium">Sin cuotas ocultas en dólares</span>
+        </div>
+      </div>
+    </div>
+    <div class="lg:col-span-5 w-full flex justify-center">
+      <div class="w-full max-w-md bg-surface-container-lowest rounded-2xl shadow-xl p-4 sm:p-5 flex flex-col gap-4">
+        <div class="flex items-center justify-between bg-surface-container-low px-4 py-2.5 rounded-xl">
+          <div class="flex items-center gap-2">
+            <div class="w-3 h-3 rounded-full bg-secondary"></div>
+            <span class="font-headline-sm text-[15px] font-bold text-primary">Código Atitlán POS</span>
+          </div>
+          <span class="font-label-sm text-label-sm text-secondary bg-secondary-container px-2 py-0.5 rounded-full font-semibold">● DEMO</span>
+        </div>
+        <div class="grid grid-cols-2 gap-2.5">
+          <button class="text-left p-3 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between h-24" onclick="addToPos('Café Americano', 18.00)">
+            <span class="font-label-md text-label-md text-on-surface line-clamp-1">☕ Café Americano</span>
+            <span class="font-label-sm text-label-sm text-on-surface-variant">Tueste Medio</span>
+            <span class="font-title-md text-title-md font-bold text-primary">Q 18.00</span>
+          </button>
+          <button class="text-left p-3 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between h-24" onclick="addToPos('Pan de Plátano', 15.00)">
+            <span class="font-label-md text-label-md text-on-surface line-clamp-1">🍌 Pan de Plátano</span>
+            <span class="font-label-sm text-label-sm text-on-surface-variant">Porción artesanal</span>
+            <span class="font-title-md text-title-md font-bold text-primary">Q 15.00</span>
+          </button>
+          <button class="text-left p-3 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between h-24" onclick="addToPos('Desayuno Típico', 45.00)">
+            <span class="font-label-md text-label-md text-on-surface line-clamp-1">🍳 Desayuno Típico</span>
+            <span class="font-label-sm text-label-sm text-on-surface-variant">Huevos, frijol, queso</span>
+            <span class="font-title-md text-title-md font-bold text-primary">Q 45.00</span>
+          </button>
+          <button class="text-left p-3 rounded-xl bg-surface-container hover:bg-surface-container-high transition-colors flex flex-col justify-between h-24" onclick="addToPos('Latte Cardamomo', 26.00)">
+            <span class="font-label-md text-label-md text-on-surface line-clamp-1">🥛 Latte Cardamomo</span>
+            <span class="font-label-sm text-label-sm text-on-surface-variant">Leche entera / almendra</span>
+            <span class="font-title-md text-title-md font-bold text-primary">Q 26.00</span>
+          </button>
+        </div>
+        <div class="bg-surface-container-low rounded-xl p-3.5 space-y-2">
+          <div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+            <span>Orden activa #1042</span>
+            <span class="font-medium text-primary" id="pos-items-count">3 artículos</span>
+          </div>
+          <div class="space-y-1 font-body-sm text-body-sm max-h-24 overflow-y-auto pr-1" id="pos-ticket-list">
+            <div class="flex justify-between items-center text-on-surface"><span>1x Café Americano</span><span class="font-medium">Q 18.00</span></div>
+            <div class="flex justify-between items-center text-on-surface"><span>1x Desayuno Típico</span><span class="font-medium">Q 45.00</span></div>
+            <div class="flex justify-between items-center text-on-surface"><span>1x Latte Cardamomo</span><span class="font-medium">Q 26.00</span></div>
+          </div>
+          <div class="pt-2 flex justify-between items-center font-headline-sm text-headline-sm font-bold text-on-surface">
+            <span>Total a cobrar:</span>
+            <span class="text-secondary" id="pos-total-val">Q 89.00</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <button class="py-2.5 px-3 rounded-xl bg-surface-container text-on-surface-variant font-label-sm text-label-sm hover:bg-surface-container-high font-medium text-center" onclick="resetPosDemo()">Limpiar Orden</button>
+          <button class="py-2.5 px-3 rounded-xl bg-primary text-on-primary font-label-sm text-label-sm font-semibold hover:bg-primary-container hover:text-on-primary-container text-center flex items-center justify-center gap-1.5 shadow-sm" onclick="handlePaymentMock('Efectivo')">
+            <span class="material-symbols-outlined text-[16px]">point_of_sale</span>
+            Cobrar en 1 Clic
+          </button>
+        </div>
+        <div class="hidden p-2.5 rounded-lg bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-medium text-center" id="hero-notification">✓ Cobro registrado. Ticket emitido.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- SECCIÓN 2: PROBLEMAS                                                        -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<section class="w-full py-space-2xl px-margin-mobile lg:px-margin bg-surface" id="problemas">
+  <div class="max-w-7xl mx-auto flex flex-col items-center text-center gap-space-sm mb-space-xl">
+    <div class="px-3 py-1 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold">LA REALIDAD DEL DÍA A DÍA</div>
+    <h2 class="font-headline-lg text-headline-lg font-bold text-on-surface max-w-2xl">¿Caja, inventario o pedidos en cuadernos y Excel?</h2>
+    <p class="font-body-md text-body-md text-on-surface-variant max-w-xl">Sabemos lo que cuesta cuadrar el día después de 12 horas atendiendo tu negocio en Panajachel. Estos dolores te quitan tiempo y dinero cada semana.</p>
+  </div>
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+    <div class="bg-surface-container-low p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:translate-y-[-2px] transition-transform">
+      <div class="space-y-space-sm">
+        <div class="w-12 h-12 rounded-xl bg-error-container text-on-error-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-[26px]">menu_book</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">El cuaderno manchado</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Hojas arrugadas por café o agua, notas rápidas que nadie entiende a las 8:00 PM y horas enteras sumando tickets con calculadora al cerrar la cortina.</p>
+      </div>
+      <div class="pt-space-md">
+        <div class="px-3 py-2 rounded-lg bg-surface-container text-error font-label-sm text-label-sm font-medium flex items-center gap-2">
+          <span class="material-symbols-outlined text-[16px]">warning</span>Hasta 45 minutos perdidos por noche
+        </div>
+      </div>
+    </div>
+    <div class="bg-surface-container-low p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:translate-y-[-2px] transition-transform">
+      <div class="space-y-space-sm">
+        <div class="w-12 h-12 rounded-xl bg-surface-container-highest text-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[26px]">table_view</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">El Excel que nadie entiende</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Se desconfigura en la pantalla del celular, las fórmulas se borran por accidente y tu equipo termina no usándolo porque les resulta pesado y confuso.</p>
+      </div>
+      <div class="pt-space-md">
+        <div class="px-3 py-2 rounded-lg bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-medium flex items-center gap-2">
+          <span class="material-symbols-outlined text-[16px]">error</span>Fórmulas rotas y datos desactualizados
+        </div>
+      </div>
+    </div>
+    <div class="bg-surface-container-low p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:translate-y-[-2px] transition-transform">
+      <div class="space-y-space-sm">
+        <div class="w-12 h-12 rounded-xl bg-surface-container text-tertiary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[26px]">receipt_long</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">Fiados y pedidos al aire</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Post-its olvidados en el mostrador y cuentas por cobrar que nadie sabe cuánto suman en realidad. Dinero que se fuga sin que te des cuenta.</p>
+      </div>
+      <div class="pt-space-md">
+        <div class="px-3 py-2 rounded-lg bg-surface-container text-tertiary-container font-label-sm text-label-sm font-medium flex items-center gap-2">
+          <span class="material-symbols-outlined text-[16px]">money_off</span>Fugas invisibles de dinero cada fin de mes
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- SECCIÓN 3: SOLUCIONES                                                       -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<section class="w-full py-space-2xl px-margin-mobile lg:px-margin bg-surface-container-low" id="soluciones">
+  <div class="max-w-7xl mx-auto flex flex-col items-center text-center gap-space-sm mb-space-xl">
+    <div class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">NUESTRA RESPUESTA TECNOLÓGICA</div>
+    <h2 class="font-headline-lg text-headline-lg font-bold text-on-surface max-w-2xl">Soluciones prácticas creadas para el ritmo de Sololá</h2>
+    <p class="font-body-md text-body-md text-on-surface-variant max-w-xl">Sin curvas de aprendizaje complejas. Tu cajero o tú mismo lo aprenden a dominar en menos de 15 minutos.</p>
+  </div>
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-space-lg">
+    <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+      <div class="absolute top-0 left-0 right-0 h-1.5 bg-primary"></div>
+      <div class="space-y-space-md">
+        <div class="flex items-center justify-between">
+          <div class="w-12 h-12 rounded-xl bg-surface-container text-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[26px]">point_of_sale</span>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">En 1 Clic</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">Control de Ventas y Caja Chica</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Cobro ultra veloz en tablet, compu o teléfono. Desglose claro entre efectivo, tarjeta Visa/Mastercard y transferencias bancarias de Banrural, BI o BAC. Corte automático exacto.</p>
+        <div class="flex flex-wrap gap-2 pt-2">
+          <span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Cierre z automático</span>
+          <span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Ticket térmico</span>
+          <span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Múltiples cajeros</span>
+        </div>
+      </div>
+      <div class="pt-space-lg">
+        <div class="flex items-center gap-2 text-secondary font-label-sm text-label-sm font-semibold">
+          <span class="material-symbols-outlined text-[18px]">check_circle</span>Fácil de usar desde el primer día
+        </div>
+      </div>
+    </div>
+    <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+      <div class="absolute top-0 left-0 right-0 h-1.5 bg-secondary"></div>
+      <div class="space-y-space-md">
+        <div class="flex items-center justify-between">
+          <div class="w-12 h-12 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-[26px]">inventory_2</span>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">Sin Desabasto</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">Inventario sin Dolor de Cabeza</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Avisos preventivos cuando te queden pocas libras de café, cajas de leche o insumos clave. Registra mermas, productos vencidos y conoce con exactitud el valor total de tu bodega.</p>
+        <div class="flex flex-wrap gap-2 pt-2">
+          <span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Alertas en pantalla</span>
+          <span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Cálculo de porciones</span>
+          <span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Proveedores</span>
+        </div>
+      </div>
+      <div class="pt-space-lg">
+        <div class="flex items-center gap-2 text-secondary font-label-sm text-label-sm font-semibold">
+          <span class="material-symbols-outlined text-[18px]">check_circle</span>Sabes exactamente qué comprar
+        </div>
+      </div>
+    </div>
+    <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+      <div class="absolute top-0 left-0 right-0 h-1.5 bg-tertiary"></div>
+      <div class="space-y-space-md">
+        <div class="flex items-center justify-between">
+          <div class="w-12 h-12 rounded-xl bg-surface-container-highest text-tertiary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[26px]">contact_page</span>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-surface-container-highest text-tertiary font-label-sm text-label-sm font-semibold">Cuentas Claras</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">Pedidos y Registro de Fiados</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Historial por cada cliente recurrente de Pana, administrado localmente en la app. Registra abonos parciales, límites de crédito y consulta el saldo de cada persona sin depender de libretas ni mensajes sueltos.</p>
+        <div class="flex flex-wrap gap-2 pt-2">
+          <span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Comprobante PDF</span>
+          <span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Límites de crédito</span>
+          <span class="px-2.5 py-1 rounded-md bg-surface-container text-on-surface-variant font-label-sm text-label-sm">Abonos parciales</span>
+        </div>
+      </div>
+      <div class="pt-space-lg">
+        <div class="flex items-center gap-2 text-secondary font-label-sm text-label-sm font-semibold">
+          <span class="material-symbols-outlined text-[18px]">check_circle</span>Cobra a tiempo y con cortesía
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- SECCIÓN 4: DEMO INTERACTIVA                                                 -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<section class="w-full py-space-2xl px-margin-mobile lg:px-margin bg-surface" id="demo">
+  <div class="max-w-7xl mx-auto">
+    <div class="bg-surface-container-lowest rounded-3xl p-space-lg lg:p-space-xl shadow-md">
+      <div class="flex flex-col lg:flex-row gap-space-xl items-center">
+        <div class="w-full lg:w-1/2 space-y-space-md">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">
+            <span class="material-symbols-outlined text-[16px]">touch_app</span>DEMO INTERACTIVA
+          </div>
+          <h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">Así se ve tu punto de venta</h2>
+          <p class="font-body-md text-body-md text-on-surface-variant">Esta es una demostración de la interfaz. Puedes tocar los productos, ver el carrito y probar los botones de cobro. Cuando trabajemos juntos, adaptamos la versión final a tus productos, precios y forma de vender.</p>
+          <div class="space-y-space-sm pt-2">
+            <div class="p-4 rounded-xl bg-error-container/40">
+              <div class="flex items-center gap-2 text-error font-title-md text-title-md font-bold">
+                <span class="material-symbols-outlined text-[20px]">close</span>EL PROBLEMA TÍPICO
+              </div>
+              <ul class="mt-2 space-y-1.5 font-body-sm text-body-sm text-on-surface-variant">
+                <li class="flex items-start gap-2"><span class="text-error font-bold">•</span>45 minutos diarios sumando notas y comandas arrugadas.</li>
+                <li class="flex items-start gap-2"><span class="text-error font-bold">•</span>Faltantes de caja sin saber quién cobró qué.</li>
+                <li class="flex items-start gap-2"><span class="text-error font-bold">•</span>Inventario estimado «al ojo», quedándose sin insumos en fin de semana.</li>
+              </ul>
+            </div>
+            <div class="p-4 rounded-xl bg-secondary-container/40">
+              <div class="flex items-center gap-2 text-secondary font-title-md text-title-md font-bold">
+                <span class="material-symbols-outlined text-[20px]">check_circle</span>CON EL SISTEMA
+              </div>
+              <ul class="mt-2 space-y-1.5 font-body-sm text-body-sm text-on-surface">
+                <li class="flex items-start gap-2"><span class="text-secondary font-bold">•</span><strong>Cierre de caja automático</strong> desde la tablet.</li>
+                <li class="flex items-start gap-2"><span class="text-secondary font-bold">•</span><strong>Órdenes registradas</strong> sin errores entre barra y cocina.</li>
+                <li class="flex items-start gap-2"><span class="text-secondary font-bold">•</span>Control de inventario al día y pedidos automáticos a proveedores.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="w-full lg:w-1/2 flex justify-center">
+          <div class="w-full max-w-lg bg-surface-container-low p-5 sm:p-6 rounded-2xl shadow-lg space-y-4">
+            <div class="flex items-center justify-between">
+              <div>
+                <h4 class="font-title-md text-title-md font-bold text-on-surface">Mostrador #1</h4>
+                <p class="font-label-sm text-label-sm text-on-surface-variant">Turno mañana — Demo</p>
+              </div>
+              <div class="text-right">
+                <span class="font-label-sm text-label-sm font-semibold text-secondary bg-secondary-container px-2.5 py-1 rounded-md">Ventas de ejemplo: Q 2,480.00</span>
+              </div>
+            </div>
+            <div class="bg-surface-container-lowest p-4 rounded-xl space-y-3">
+              <div class="flex justify-between items-center text-on-surface font-title-md text-title-md font-semibold">
+                <span>Detalle de Consumo</span>
+                <span class="text-on-surface-variant font-label-sm text-label-sm">Mesa 4</span>
+              </div>
+              <div class="space-y-2 font-body-sm text-body-sm">
+                <div class="flex justify-between items-center py-1">
+                  <div>
+                    <p class="font-medium text-on-surface">2x Café Americano</p>
+                    <p class="font-label-sm text-label-sm text-on-surface-variant">Tueste medio</p>
+                  </div>
+                  <span class="font-semibold text-on-surface">Q 36.00</span>
+                </div>
+                <div class="flex justify-between items-center py-1">
+                  <div>
+                    <p class="font-medium text-on-surface">1x Croissant Horneado</p>
+                    <p class="font-label-sm text-label-sm text-on-surface-variant">Mantequilla artesanal</p>
+                  </div>
+                  <span class="font-semibold text-on-surface">Q 22.00</span>
+                </div>
+                <div class="flex justify-between items-center py-1">
+                  <div>
+                    <p class="font-medium text-on-surface">2x Desayuno Completo</p>
+                    <p class="font-label-sm text-label-sm text-on-surface-variant">Frijol volteado, plátanos, crema</p>
+                  </div>
+                  <span class="font-semibold text-on-surface">Q 79.00</span>
+                </div>
+              </div>
+              <div class="pt-3 flex justify-between items-center">
+                <span class="font-headline-sm text-headline-sm font-bold text-on-surface">Total:</span>
+                <span class="font-headline-sm text-headline-sm font-extrabold text-secondary">Q 137.00</span>
+              </div>
+            </div>
+            <div class="grid grid-cols-3 gap-2">
+              <button class="p-2.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold text-center transition-colors" onclick="handlePaymentMock('Efectivo')">💵 Efectivo</button>
+              <button class="p-2.5 rounded-xl bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md font-semibold text-center transition-colors" onclick="handlePaymentMock('Tarjeta')">💳 Tarjeta</button>
+              <button class="p-2.5 rounded-xl bg-secondary text-on-secondary font-label-md text-label-md font-semibold text-center hover:bg-on-secondary-container transition-colors" onclick="handlePaymentMock('Imprimir')">🖨️ Imprimir</button>
+            </div>
+            <div class="hidden p-3 rounded-lg bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-medium text-center" id="payment-notification">¡Acción ejecutada correctamente en la demo!</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- SECCIÓN 5: SERVICIOS                                                        -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<section class="w-full py-space-2xl px-margin-mobile lg:px-margin bg-surface-container-low" id="servicios">
+  <div class="max-w-7xl mx-auto flex flex-col items-center text-center gap-space-sm mb-space-xl">
+    <div class="px-3 py-1 rounded-full bg-surface-container-highest text-primary font-label-sm text-label-sm font-semibold">NUESTRO CATÁLOGO DE SERVICIOS</div>
+    <h2 class="font-headline-lg text-headline-lg font-bold text-on-surface max-w-2xl">Desarrollos que solucionan problemas puntuales</h2>
+    <p class="font-body-md text-body-md text-on-surface-variant max-w-xl">No compras una plantilla genérica que no se adapta a tu negocio. Lo programamos para que calce con tu forma de vender en Panajachel.</p>
+  </div>
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-lg">
+    <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:translate-y-[-2px] transition-transform">
+      <div class="space-y-space-sm">
+        <div class="w-10 h-10 rounded-lg bg-surface-container text-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]">point_of_sale</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">1. Sistemas POS / Punto de Venta</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Rápido, táctil y adaptado a tu mostrador. Compatible con impresoras térmicas Bluetooth de bajo costo, gavetas de dinero y lectores de códigos de barra.</p>
+      </div>
+      <div class="pt-space-md">
+        <span class="inline-flex items-center gap-1.5 font-label-sm text-label-sm text-primary font-semibold">Ideal para Cafés, Restaurantes y Boutiques</span>
+      </div>
+    </div>
+    <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:translate-y-[-2px] transition-transform">
+      <div class="space-y-space-sm">
+        <div class="w-10 h-10 rounded-lg bg-secondary-container text-on-secondary-container flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]">shelves</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">2. Control de Inventario y Bodega</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Entradas, salidas y compras a proveedores locales. Registro de costos por lote, alertas de reposición y cálculo exacto de margen de ganancia real.</p>
+      </div>
+      <div class="pt-space-md">
+        <span class="inline-flex items-center gap-1.5 font-label-sm text-label-sm text-secondary font-semibold">Ideal para Ferreterías, Farmacias y Mini-Markets</span>
+      </div>
+    </div>
+    <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:translate-y-[-2px] transition-transform">
+      <div class="space-y-space-sm">
+        <div class="w-10 h-10 rounded-lg bg-surface-container-highest text-tertiary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]">calendar_month</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">3. Citas y Reservas Automatizadas</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Tus clientes reservan su turno desde su teléfono. Recordatorios configurables para evitar cancelaciones de última hora o citas desatendidas.</p>
+      </div>
+      <div class="pt-space-md">
+        <span class="inline-flex items-center gap-1.5 font-label-sm text-label-sm text-tertiary font-semibold">Ideal para Barberías, Spas, Hoteles y Tours en lancha</span>
+      </div>
+    </div>
+    <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:translate-y-[-2px] transition-transform">
+      <div class="space-y-space-sm">
+        <div class="w-10 h-10 rounded-lg bg-secondary-container text-secondary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]">chat_bubble</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">4. Catálogo Web y Pedidos Internos</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Tu menú o catálogo web con carrito que registra los pedidos directamente en tu panel. Ves las órdenes entrar en tu sistema, sin comisiones de aplicaciones externas ni depender de chats.</p>
+      </div>
+      <div class="pt-space-md">
+        <span class="inline-flex items-center gap-1.5 font-label-sm text-label-sm text-secondary font-semibold">Directo a tu panel, sin intermediarios</span>
+      </div>
+    </div>
+    <div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm flex flex-col justify-between hover:translate-y-[-2px] transition-transform md:col-span-2 lg:col-span-2">
+      <div class="space-y-space-sm">
+        <div class="w-10 h-10 rounded-lg bg-surface-container text-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[24px]">analytics</span>
+        </div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface">5. Reportes y Métricas en tu Teléfono</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant max-w-xl">Mira cuánto vendiste hoy desde tu casa o cuando estés fuera de Panajachel. Gráficas sencillas que te muestran qué producto se vende más, horas pico de afluencia y utilidades netas del día sin tener que pedir explicaciones.</p>
+      </div>
+      <div class="pt-space-md flex flex-wrap items-center gap-3">
+        <span class="px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">Acceso seguro desde cualquier lugar</span>
+        <span class="font-label-sm text-label-sm text-on-surface-variant">Sincronización en la nube con respaldo diario</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- SECCIÓN 6: PROCESO                                                          -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<section class="w-full py-space-2xl px-margin-mobile lg:px-margin bg-surface" id="proceso">
+  <div class="max-w-7xl mx-auto flex flex-col items-center text-center gap-space-sm mb-space-xl">
+    <div class="px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">CÓMO TRABAJAMOS</div>
+    <h2 class="font-headline-lg text-headline-lg font-bold text-on-surface max-w-2xl">De la idea a tu mostrador en 4 pasos claros</h2>
+    <p class="font-body-md text-body-md text-on-surface-variant max-w-xl">Sin sorpresas, sin lenguaje técnico confuso y con la tranquilidad de que coordinamos visitas en tu propio local.</p>
+  </div>
+  <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-md relative">
+    <div class="bg-surface-container-low p-space-md rounded-2xl flex flex-col justify-between">
+      <div>
+        <div class="w-10 h-10 rounded-full bg-primary text-on-primary font-title-md text-title-md font-bold flex items-center justify-center mb-space-sm">1</div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface mb-2">Diagnóstico Gratuito</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Nos sentamos en tu negocio en Panajachel (visita coordinada) o por videollamada. Vemos cómo cobras hoy, dónde hay retrasos y qué te quita tiempo al cerrar.</p>
+      </div>
+      <div class="pt-space-md font-label-sm text-label-sm font-medium text-secondary">✓ Q0 sin compromiso alguno</div>
+    </div>
+    <div class="bg-surface-container-low p-space-md rounded-2xl flex flex-col justify-between">
+      <div>
+        <div class="w-10 h-10 rounded-full bg-secondary text-on-secondary font-title-md text-title-md font-bold flex items-center justify-center mb-space-sm">2</div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface mb-2">Prototipo a tu Medida</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Armamos una versión inicial con tus productos, tus precios en Quetzales y tus categorías reales antes de cobrarte un solo centavo.</p>
+      </div>
+      <div class="pt-space-md font-label-sm text-label-sm font-medium text-primary">✓ Visualizas el resultado final</div>
+    </div>
+    <div class="bg-surface-container-low p-space-md rounded-2xl flex flex-col justify-between">
+      <div>
+        <div class="w-10 h-10 rounded-full bg-tertiary text-on-tertiary font-title-md text-title-md font-bold flex items-center justify-center mb-space-sm">3</div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface mb-2">Prueba Piloto Real</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Lo probamos en tu caja durante 1 semana junto a tu equipo. Ajustamos botones, impresiones y flujos hasta que todos estén 100% cómodos.</p>
+      </div>
+      <div class="pt-space-md font-label-sm text-label-sm font-medium text-secondary">✓ Cero riesgos operativos</div>
+    </div>
+    <div class="bg-surface-container-low p-space-md rounded-2xl flex flex-col justify-between">
+      <div>
+        <div class="w-10 h-10 rounded-full bg-on-surface text-surface font-title-md text-title-md font-bold flex items-center justify-center mb-space-sm">4</div>
+        <h3 class="font-title-md text-title-md font-bold text-on-surface mb-2">Entrega y Soporte Local</h3>
+        <p class="font-body-sm text-body-sm text-on-surface-variant">Si algo falla o tienes una duda, te respondemos por WhatsApp y coordinamos visitas. Sin conmutadores, tickets en el extranjero ni respuestas automatizadas.</p>
+      </div>
+      <div class="pt-space-md font-label-sm text-label-sm font-medium text-primary">✓ Soporte humano en Pana</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- SECCIÓN 7: PRECIOS                                                          -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<section class="w-full py-space-2xl px-margin-mobile lg:px-margin bg-surface-container-low" id="precios">
+  <div class="max-w-7xl mx-auto flex flex-col items-center text-center gap-space-sm mb-space-xl">
+    <div class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">TRANSPARENCIA TOTAL</div>
+    <h2 class="font-headline-lg text-headline-lg font-bold text-on-surface max-w-2xl">Planes transparentes pensados para negocios locales</h2>
+    <p class="font-body-md text-body-md text-on-surface-variant max-w-xl">Cotización justa en Quetzales adaptada al tamaño exacto de tu negocio. Sin contratos forzosos ni mensualidades en dólares que suben sin aviso.</p>
+  </div>
+  <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-space-lg items-stretch">
+    <div class="bg-surface-container-lowest p-space-lg rounded-3xl shadow-sm flex flex-col justify-between">
+      <div class="space-y-space-md">
+        <div class="inline-flex px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">PASO 1</div>
+        <div>
+          <h3 class="font-title-md text-title-md font-bold text-on-surface">Diagnóstico Inicial</h3>
+          <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Conoce qué puedes optimizar antes de invertir.</p>
+        </div>
+        <div class="py-2">
+          <span class="font-display text-display font-extrabold text-on-surface">Q 0</span>
+          <span class="font-body-sm text-body-sm text-on-surface-variant ml-1 font-medium">/ 100% Gratuito</span>
+        </div>
+        <ul class="space-y-3 font-body-sm text-body-sm text-on-surface">
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">check</span><span>Visita coordinada a tu local en Panajachel</span></li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">check</span><span>Auditoría de tu flujo actual de ventas y caja</span></li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">check</span><span>Propuesta de solución recomendada por escrito</span></li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">check</span><span>Sin ningún tipo de compromiso de compra</span></li>
+        </ul>
+      </div>
+      <div class="pt-space-lg">
+        <a class="w-full inline-flex items-center justify-center gap-2 bg-surface-container text-on-surface hover:bg-surface-container-high py-3.5 px-4 rounded-xl font-label-md text-label-md font-semibold transition-colors" href="https://wa.me/50247913781?text=Hola,%20quiero%20solicitar%20el%20Diagn%C3%B3stico%20Inicial%20Gratuito" rel="noopener noreferrer" target="_blank">Solicitar Visita Gratuita</a>
+      </div>
+    </div>
+    <div class="bg-surface-container-lowest p-space-lg rounded-3xl shadow-xl flex flex-col justify-between relative overflow-hidden ring-2 ring-primary">
+      <div class="absolute top-0 right-0 bg-secondary text-on-secondary px-4 py-1.5 rounded-bl-xl font-label-sm text-label-sm font-bold">CUPOS LIMITADOS DE PILOTO</div>
+      <div class="space-y-space-md">
+        <div class="inline-flex px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">LANZAMIENTO SOLOLÁ</div>
+        <div>
+          <h3 class="font-title-md text-title-md font-bold text-on-surface">Programa Piloto Local</h3>
+          <p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Implementación completa llave en mano.</p>
+        </div>
+        <div class="py-2">
+          <span class="font-headline-lg text-headline-lg font-extrabold text-primary">Cotización a medida</span>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">Definimos el monto según el tamaño y módulos de tu negocio</p>
+        </div>
+        <ul class="space-y-3 font-body-sm text-body-sm text-on-surface">
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span><span><strong>Sistema 100% personalizado</strong> a tu mostrador</span></li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span><span>Carga inicial de tus productos, recetas y precios</span></li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span><span><strong>Capacitación presencial</strong> para ti y tus empleados</span></li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span><span><strong>Soporte por WhatsApp y visitas coordinadas</strong></span></li>
+          <li class="flex items-center gap-2"><span class="material-symbols-outlined text-secondary text-[20px]">check_circle</span><span>Garantía de satisfacción o ajustes sin costo</span></li>
+        </ul>
+      </div>
+      <div class="pt-space-lg">
+        <a class="w-full inline-flex items-center justify-center gap-2 bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container py-3.5 px-4 rounded-xl font-label-md text-label-md font-semibold transition-colors shadow-md" href="https://wa.me/50247913781?text=Hola,%20quiero%20postular%20mi%20negocio%20al%20Programa%20Piloto%20de%20C%C3%B3digo%20Atitl%C3%A1n" rel="noopener noreferrer" target="_blank">Postular mi Negocio al Piloto</a>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-4xl mx-auto mt-space-md p-4 rounded-2xl bg-surface-container flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+    <div class="flex items-center gap-3">
+      <span class="material-symbols-outlined text-secondary text-[28px]">handshake</span>
+      <span class="font-body-sm text-body-sm text-on-surface">Todos los pagos se efectúan en <strong>Quetzales (GTQ)</strong> con recibo interno.</span>
+    </div>
+    <span class="text-primary font-label-sm text-label-sm font-semibold shrink-0">100% Local</span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- SECCIÓN 8: PREGUNTAS FRECUENTES                                             -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<section class="w-full py-space-2xl px-margin-mobile lg:px-margin bg-surface-container-low" id="preguntas">
+  <div class="max-w-4xl mx-auto flex flex-col items-center text-center gap-space-sm mb-space-xl">
+    <div class="px-3 py-1 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-semibold">RESPUESTAS DIRECTAS</div>
+    <h2 class="font-headline-lg text-headline-lg font-bold text-on-surface">Preguntas Frecuentes</h2>
+    <p class="font-body-md text-body-md text-on-surface-variant">Aclaramos tus dudas para que tomes la mejor decisión para tu emprendimiento.</p>
+  </div>
+  <div class="max-w-4xl mx-auto space-y-space-sm">
+    <div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm">
+      <button class="w-full flex items-center justify-between text-left gap-4" onclick="toggleFaq('faq-1')">
+        <span class="font-title-md text-title-md font-bold text-on-surface">¿Cuánto tiempo tarda en estar listo mi sistema?</span>
+        <span class="material-symbols-outlined text-primary text-[24px] transition-transform" id="faq-1-icon">expand_more</span>
+      </button>
+      <div class="hidden pt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-1">Entre 1 a 3 semanas dependiendo de lo que necesites. Empezamos con una versión funcional muy rápido para que no tengas que esperar meses para empezar a ver orden en tu caja.</div>
+    </div>
+    <div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm">
+      <button class="w-full flex items-center justify-between text-left gap-4" onclick="toggleFaq('faq-2')">
+        <span class="font-title-md text-title-md font-bold text-on-surface">¿Funciona si se va el internet en Panajachel?</span>
+        <span class="material-symbols-outlined text-primary text-[24px] transition-transform" id="faq-2-icon">expand_more</span>
+      </button>
+      <div class="hidden pt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-2"><strong>Sí, totalmente.</strong> Diseñamos nuestros sistemas con capacidad <em>offline</em> (fuera de línea). Puedes seguir cobrando, imprimiendo tickets y guardando comandas. Cuando la conexión regrese, el sistema se sincroniza automáticamente a la nube.</div>
+    </div>
+    <div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm">
+      <button class="w-full flex items-center justify-between text-left gap-4" onclick="toggleFaq('faq-3')">
+        <span class="font-title-md text-title-md font-bold text-on-surface">¿Mis datos y números de ventas están seguros?</span>
+        <span class="material-symbols-outlined text-primary text-[24px] transition-transform" id="faq-3-icon">expand_more</span>
+      </button>
+      <div class="hidden pt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-3">Son 100% privados y de tu absoluta propiedad. Los respaldos se hacen de forma cifrada y solo tú tienes la contraseña de administrador. Ni tus empleados ni terceros pueden ver los márgenes de ganancia a menos que tú les des permiso de administrador.</div>
+    </div>
+    <div class="bg-surface-container-lowest rounded-2xl p-space-md shadow-sm">
+      <button class="w-full flex items-center justify-between text-left gap-4" onclick="toggleFaq('faq-4')">
+        <span class="font-title-md text-title-md font-bold text-on-surface">¿Dan soporte si a mis empleados les cuesta usarlo?</span>
+        <span class="material-symbols-outlined text-primary text-[24px] transition-transform" id="faq-4-icon">expand_more</span>
+      </button>
+      <div class="hidden pt-3 font-body-md text-body-md text-on-surface-variant leading-relaxed" id="faq-4">Capacitamos en persona a tu equipo en tu propio negocio en Panajachel. Les enseñamos paso a paso con paciencia. Además, resolvemos cualquier eventualidad directamente por WhatsApp o coordinando visitas.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<!-- SECCIÓN 9: CTA FINAL                                                        -->
+<!-- Aquí se usa LogoVertical.png sobre tarjeta blanca para que se vea bien     -->
+<!-- sobre el gradiente oscuro, sin importar los colores del logo.               -->
+<!-- ═══════════════════════════════════════════════════════════════════════════ -->
+<section class="w-full py-space-2xl px-margin-mobile lg:px-margin bg-surface" id="contacto">
+  <div class="max-w-5xl mx-auto rounded-3xl bg-gradient-to-br from-primary via-primary to-primary-container dark:from-primary-container dark:via-tertiary-container dark:to-tertiary-container p-space-xl text-on-primary dark:text-on-primary-container shadow-xl relative overflow-hidden">
+    <div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-secondary-container/20 dark:bg-secondary/10 blur-2xl pointer-events-none"></div>
+    <div class="relative z-10 flex flex-col items-center text-center gap-space-md max-w-2xl mx-auto">
+
+      <!-- Logo vertical sobre tarjeta blanca (visible en modo claro y oscuro) -->
+      <div class="inline-flex items-center justify-center bg-white p-3 rounded-2xl shadow-lg">
+        <img src="img/LogoVertical.png" alt="Código Atitlán" class="h-24 w-auto" />
+      </div>
+
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md font-label-sm text-label-sm font-semibold">📍 ATENCIÓN DIRECTA EN PANAJACHEL Y ALREDEDORES</div>
+      <h2 class="font-display text-headline-lg font-black tracking-tight text-balance">Da el paso hoy para tener un negocio ordenado y que te dé tranquilidad</h2>
+      <p class="font-body-lg text-body-lg text-on-primary-container text-pretty">Déjanos mostrarte sin costo alguno cómo se vería tu sistema antes de gastar un solo quetzal. Platiquemos de tus metas este mes.</p>
+      <div class="pt-space-sm flex flex-col sm:flex-row items-center gap-space-sm w-full sm:w-auto">
+        <a class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-secondary text-on-secondary px-8 py-4 rounded-xl font-title-md text-title-md font-bold shadow-lg hover:bg-secondary-container hover:text-on-secondary-container transition-all hover:scale-105 active:scale-95" href="https://wa.me/50247913781?text=Hola%20C%C3%B3digo%20Atitl%C3%A1n,%20quisiera%20agendar%20mi%20diagn%C3%B3stico%20gratis" rel="noopener noreferrer" target="_blank">
+          <span class="material-symbols-outlined text-[24px]">chat</span>
+          <span>Escríbenos por WhatsApp (+502 4791-3781)</span>
+        </a>
+      </div>
+      <p class="font-label-sm text-label-sm text-on-primary-container/80">Respuesta promedio en menos de 20 minutos • Visitas coordinadas en Panajachel</p>
+    </div>
+  </div>
+</section>
+
+</div>
+
+<!-- SCRIPTS -->
+<script>
+  let currentTotal = 89.00;
+  let itemsCount = 3;
+
+  function addToPos(name, price) {
+    currentTotal += price;
+    itemsCount += 1;
+    const countEl = document.getElementById('pos-items-count');
+    const totalEl = document.getElementById('pos-total-val');
+    const listEl = document.getElementById('pos-ticket-list');
+    if (countEl) countEl.innerText = itemsCount + ' artículos';
+    if (totalEl) totalEl.innerText = 'Q ' + currentTotal.toFixed(2);
+    if (listEl) {
+      const itemRow = document.createElement('div');
+      itemRow.className = 'flex justify-between items-center text-on-surface';
+      itemRow.innerHTML = '<span>1x ' + name + '</span><span class="font-medium">Q ' + price.toFixed(2) + '</span>';
+      listEl.appendChild(itemRow);
+      listEl.scrollTop = listEl.scrollHeight;
+    }
+  }
+
+  function resetPosDemo() {
+    currentTotal = 0.00;
+    itemsCount = 0;
+    const countEl = document.getElementById('pos-items-count');
+    const totalEl = document.getElementById('pos-total-val');
+    const listEl = document.getElementById('pos-ticket-list');
+    if (countEl) countEl.innerText = '0 artículos';
+    if (totalEl) totalEl.innerText = 'Q 0.00';
+    if (listEl) listEl.innerHTML = '<div class="text-on-surface-variant italic py-2">Orden limpia. Toca cualquier producto arriba.</div>';
+  }
+
+  function handlePaymentMock(type) {
+    const notif = document.getElementById('payment-notification');
+    if (notif) {
+      notif.innerText = '✓ Cobro registrado vía ' + type + '. Ticket enviado.';
+      notif.classList.remove('hidden');
+      setTimeout(() => { notif.classList.add('hidden'); }, 4000);
+    }
+    const heroNotif = document.getElementById('hero-notification');
+    if (heroNotif) {
+      heroNotif.innerText = '✓ Cobro registrado vía ' + type + '. Ticket emitido.';
+      heroNotif.classList.remove('hidden');
+      setTimeout(() => { heroNotif.classList.add('hidden'); }, 4000);
+    }
+  }
+
+  function toggleFaq(id) {
+    const el = document.getElementById(id);
+    const icon = document.getElementById(id + '-icon');
+    if (el) {
+      if (el.classList.contains('hidden')) {
+        el.classList.remove('hidden');
+        if (icon) icon.classList.add('rotate-180');
+      } else {
+        el.classList.add('hidden');
+        if (icon) icon.classList.remove('rotate-180');
+      }
+    }
+  }
+
+  /* MODO OSCURO */
+  (function () {
+    const root = document.documentElement;
+    const toggle = document.getElementById('theme-toggle');
+    const icon = document.getElementById('theme-icon');
+
+    function syncIcon() {
+      if (!icon) return;
+      icon.textContent = root.classList.contains('dark') ? 'light_mode' : 'dark_mode';
+    }
+
+    syncIcon();
+
+    if (toggle) {
+      toggle.addEventListener('click', () => {
+        const isDark = root.classList.toggle('dark');
+        try { localStorage.setItem('theme', isDark ? 'dark' : 'light'); } catch (e) {}
+        syncIcon();
+      });
+    }
+
+    try {
+      const mq = window.matchMedia('(prefers-color-scheme: dark)');
+      mq.addEventListener('change', (e) => {
+        if (!localStorage.getItem('theme')) {
+          root.classList.toggle('dark', e.matches);
+          syncIcon();
+        }
+      });
+    } catch (e) {}
+  })();
+</script>
+</main>
+
+<!-- BOTÓN FLOTANTE WHATSAPP -->
+<aside class="fixed bottom-6 right-6 z-50 flex items-center gap-3 group">
+  <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none bg-inverse-surface text-inverse-on-surface font-label-sm text-label-sm px-3.5 py-1.5 rounded-lg shadow-[0_10px_15px_-3px_rgba(14,116,144,0.08)] whitespace-nowrap">¿Platicamos de tu negocio?</div>
+  <a aria-label="WhatsApp Código Atitlán" class="w-14 h-14 rounded-full bg-secondary text-on-secondary flex items-center justify-center shadow-[0_10px_15px_-3px_rgba(14,116,144,0.18)] hover:scale-105 active:scale-95 transition-transform duration-200" href="https://wa.me/50247913781" rel="noopener noreferrer" target="_blank">
+    <span class="material-symbols-outlined text-[28px]">chat</span>
+  </a>
+</aside>
+
+<!-- FOOTER -->
+<footer class="w-full bg-surface-container-low text-on-surface">
+  <div class="w-full px-margin-mobile lg:px-margin py-space-2xl">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-xl mb-space-xl">
+      <div class="space-y-space-md">
+        <!-- Logo horizontal (versión blanqueada en modo oscuro) -->
+        <div class="flex items-center">
+          <img src="img/LogoHorizontal.png" alt="Código Atitlán" class="h-10 w-auto dark:brightness-0 dark:invert" />
+        </div>
+        <p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">Software que entiende tu negocio. Ingeniería de software con identidad del altiplano para los negocios y emprendimientos del Lago de Atitlán.</p>
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container font-label-sm text-label-sm text-primary">
+          <span class="material-symbols-outlined text-[16px]">pin_drop</span>Panajachel, Sololá, Guatemala
+        </div>
+      </div>
+      <div class="space-y-space-sm">
+        <h3 class="font-title-md text-title-md text-on-surface">Navegación</h3>
+        <ul class="space-y-2.5 font-body-sm text-body-sm text-on-surface-variant">
+          <li><a class="hover:text-primary transition-colors" href="#problemas">Diagnóstico de Retos</a></li>
+          <li><a class="hover:text-primary transition-colors" href="#soluciones">Nuestras Soluciones</a></li>
+          <li><a class="hover:text-primary transition-colors" href="#demo">Demo Interactiva</a></li>
+          <li><a class="hover:text-primary transition-colors" href="#servicios">Servicios Digitales</a></li>
+          <li><a class="hover:text-primary transition-colors" href="#precios">Planes Transparentes</a></li>
+          <li><a class="hover:text-primary transition-colors" href="#preguntas">Preguntas Frecuentes</a></li>
+        </ul>
+      </div>
+      <div class="space-y-space-sm">
+        <h3 class="font-title-md text-title-md text-on-surface">Contacto Directo</h3>
+        <ul class="space-y-3 font-body-sm text-body-sm text-on-surface-variant">
+          <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[18px] text-secondary mt-0.5">chat</span><span>WhatsApp: +502 4791-3781</span></li>
+          <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[18px] text-primary mt-0.5">mail</span><span>atitlancodigo@gmail.com</span></li>
+          <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[18px] text-tertiary mt-0.5">schedule</span><span>Atención por WhatsApp<br/>Visitas coordinadas en Panajachel</span></li>
+          <li class="flex items-start gap-2"><span class="material-symbols-outlined text-[18px] text-outline mt-0.5">location_on</span><span>Panajachel, Sololá, Guatemala</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pt-space-lg flex flex-col sm:flex-row items-center justify-between gap-space-md text-center sm:text-left text-on-surface-variant font-label-sm text-label-sm">
+      <p>© 2026 Código Atitlán. Desarrollado con orgullo en Panajachel, Sololá, Guatemala.</p>
+      <p class="text-on-surface-variant">Hecho con orgullo en Guatemala 🇬🇹</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
